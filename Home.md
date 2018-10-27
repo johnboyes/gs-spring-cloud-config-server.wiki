@@ -1,5 +1,5 @@
 ### Useful configuration options
 
-Expose more health information (at `/actuator/health`): `endpoints.health.sensitive=false`
+Expose more health information (at `/actuator/health`): `management.endpoint.health.show-details=always`
 
-e.g. `mvn spring-boot:run -Dendpoints.health.sensitive=false`
+e.g. `mvn spring-boot:run -Dmanagement.endpoint.health.show-details=always`
